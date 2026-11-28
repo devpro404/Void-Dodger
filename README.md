@@ -6,7 +6,7 @@ Void Dodger Mein Eigenes Spiel
 # Gemacht Mit Claude Sonnet 5.5!
 
 
-Wie Du Kannst Nicht Kaken
+Wie Du es Öffnest
 1. Downloade [Python](https://www.python.org/ftp/python/pymanager/python-manager-26.4.msix)!
 2. Öffne cmd als admin und schreibe
 
