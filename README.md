@@ -28,7 +28,6 @@ Getestet Auf
 Windows 11
 Windows 10
 Windows 7
-# ist noch In Bearbeitung!
 
 # Steuerung:
 WASD / Pfeiltasten  oder  linke Maustaste gedrückt halten (Schiff folgt der Maus)
