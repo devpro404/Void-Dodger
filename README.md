@@ -11,10 +11,10 @@ Wie Du es Öffnest
 2. Öffne cmd als admin und schreibe
 
 ```text
-py -m pip install --upgrade pip
+python -m pip install --upgrade pip
 ```
 ```text
-py -m pip install pygame-ce.
+python -m pip install pygame-ce
 ```
 
 3. Öffnen und Spass Haben!
